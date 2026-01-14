@@ -1,0 +1,207 @@
+*{ margin:0; padding:0; box-sizing:border-box; }
+body, html { height:100%; font-family:Arial,sans-serif; overflow-y:scroll; }
+body {
+  /*background: url('68258715ae066.jpeg') no-repeat center/cover;*/
+  color: #fff;
+  background-color: black;
+}
+nav {
+  display:flex; align-items:center;
+  justify-content:space-between;
+  padding:1rem 2rem;
+  background:rgba(0,0,0,0.6);
+  position:fixed; width:100%; top:0; z-index:10;
+}
+.logo img { vertical-align:middle; }
+.logo { font-size:1.3rem; font-weight:bold; }
+.menu-toggle { display:none; font-size:2rem; cursor:pointer; }
+.nav-links { list-style:none; display:flex; gap:1.5rem; }
+.nav-links a { color:#fff; text-decoration:none; font-weight:bold; }
+
+/* MOBILE MENU */
+@media (max-width:768px) {
+  .menu-toggle { display:block; }
+  .nav-links {
+    position:absolute; top:100%; left: 2px; width:100%;
+    flex-direction:column; background:rgba(0,0,0,0.8);
+    display:none;
+  }
+  .nav-links li { text-align:center; padding:1rem 0; }
+  .nav-links.show { display:flex; };
+  .nav-links li {
+   margin-right: 40%;
+    position: relative;
+  }
+}
+
+/* Slider */
+.hero { height:60vh; margin-top:60px; position:relative; overflow:hidden; }
+.slideshow { position:relative; height:100%; }
+.slides .slide {
+  position:absolute; width:100%; height:100%; 
+  background-size:cover; background-position:center;
+  opacity:0; transition:opacity 1s ease, transform 0.3s ease;
+}
+/* for the first image  */
+.slides .slide.active { opacity:1; }
+.slides .slide:hover { transform: scale(1.05); }
+.slide-text {
+  position:absolute; bottom:20px; left:20px;
+  background:rgba(0,0,0,0.6); padding:0.5rem 1rem;
+  font-size:1.5rem;
+}
+
+.prev, .next {
+  position:absolute; top:50%; background:rgba(0,0,0,0.5);
+  border:none; color:#fff; padding:0.5rem;
+  cursor:pointer; transform:translateY(-50%);
+}
+
+.prev { left:10px; } .next { right:10px; }
+
+/* CARDS */
+.cards { padding:2rem; backdrop-filter: blur(5px); }
+.card-container {
+  display:flex; gap:1rem; flex-wrap:wrap; justify-content:center;
+}
+.card {
+  background:rgba(255,255,255,0.1);
+  padding:1rem; border-radius:8px;
+  width:300px; text-align:center;
+  overflow:hidden; transition: transform 0.8s;
+}
+.card img { width:100%; border-radius:4px; transition: transform 0.3s; }
+@media (min-width:100%) {
+  .card:hover { transform:scale(1.05); }
+  .card:hover img { transform:scale(1.5); }
+}
+
+/* ABOUT */
+.about { padding:2rem; backdrop-filter: blur(5px); text-align:center; }
+
+/* FOOTER */
+footer .footer-container {
+  background:#222;
+  padding:1.5rem 2rem;
+  display:flex; flex-wrap:wrap;
+  justify-content:space-between;
+  text-align:center;
+}
+.footer-container > div { margin:0.5rem; }
+.footer-container a { color:#1e90ff; text-decoration:none; }
+
+/* SCROLLBAR*/
+body::-webkit-scrollbar {
+  width:8px;
+}
+body::-webkit-scrollbar-track {
+  background:rgba(255,255,255,0.1);
+}
+body::-webkit-scrollbar-thumb {
+  background:rgba(30,144,255,0.6);
+  border-radius:4px;
+}
+
+.each{
+    background-color: rgba(0, 128, 0, 0.281);     
+}
+
+.filer{
+    padding:2rem; backdrop-filter: blur(5px); text-align:center;
+    align-items: center;
+    position: relative;
+}
+
+.contact{
+    align-items: center;
+    position: relative;
+}
+
+.rc{
+  height: 200px;
+  overflow: hidden;
+}
+.rc img{
+  object-fit: cover;
+  transition: transform 0.8s;
+  height: 100%;
+}
+.rc:hover img {
+  transform: scale(1.15);
+}
+
+.c{
+  height: 200px;
+  overflow: hidden;
+}
+.c img{
+  object-fit: cover;
+  transition: transform 0.8s;
+  height: 100%;
+}
+.c:hover img {
+  transform: scale(1.15);
+}
+
+.d{
+  height: 200px;
+  overflow: hidden;
+}
+.d img{
+  object-fit: cover;
+  transition: transform 0.8s;
+  height: 100%;
+}
+.d:hover img {
+  transform: scale(1.15);
+}
+
+.e{
+  height: 200px;
+  overflow: hidden;
+}
+.e img{
+  object-fit: cover;
+  transition: transform 0.8s;
+  height: 100%;
+}
+.e:hover img {
+  transform: scale(1.15);
+}
+
+.e-flyer{
+  height: 70%;
+  overflow: hidden;
+  align-items: center;
+  text-align: center;
+}
+.e-flyer img{
+  transition: transform 0.8s;
+  height: 5%;
+  align-items: center;
+}
+.e-flyer:hover img {
+  transform: scale(1.10);
+  align-items: center;
+}
+@media (max-width:1024px) {
+  .e-flyer {
+    flex-direction:row; background:rgba(0,0,0,0.8);
+    
+  }
+}
+.logg{
+  height: 70%;
+  overflow: hidden;
+  align-items: center;
+  text-align: center;
+}
+.logg img{
+  transition: transform 0.8s;
+  height: 5%;
+  align-items: center;
+}
+.logg:hover img {
+  transform: scale(1.10);
+  align-items: center;
+}

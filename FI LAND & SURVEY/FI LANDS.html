@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> FI LANDS</title>
+  <style>* { margin:0; padding:0; box-sizing:border-box; }
+    body, html { height:100%; font-family:Arial,sans-serif; overflow-y:scroll; }
+    body {
+      /*background: url('68258715ae066.jpeg') no-repeat center/cover;*/
+      color: #fff;
+      background-color: black;
+    }
+    nav {
+      display:flex; align-items:center;
+      justify-content:space-between;
+      padding:1rem 2rem;
+      background:rgba(0,0,0,0.6);
+      position:fixed; width:100%; top:0; z-index:10;
+    }
+    .logo img { vertical-align:middle; }
+    .logo { font-size:1.3rem; font-weight:bold; }
+    .menu-toggle { display:none; font-size:2rem; cursor:pointer; }
+    .nav-links { list-style:none; display:flex; gap:1.5rem; }
+    .nav-links a { color:#fff; text-decoration:none; font-weight:bold; }
+    
+    /* MOBILE MENU */
+    @media (max-width:768px) {
+      .menu-toggle { display:block; }
+      .nav-links {
+        position:absolute; top:100%; left:0; width:100%;
+        flex-direction:column; background:rgba(0,0,0,0.8);
+        display:none;
+      }
+      .nav-links li { text-align:center; padding:1rem 0; }
+      .nav-links.show { display:flex; }
+    }
+    
+    /* Slider */
+    .hero { height:60vh; margin-top:60px; position:relative; overflow:hidden; }
+    .slideshow { position:relative; height:100%; }
+    .slides .slide {
+      position:absolute; width:100%; height:100%; 
+      background-size:cover; background-position:center;
+      opacity:0; transition:opacity 1s ease, transform 0.3s ease;
+    }
+    /* for the first image  */
+    .slides .slide.active { opacity:1; }
+    .slides .slide:hover { transform: scale(1.05); }
+    .slide-text {
+      position:absolute; bottom:20px; left:20px;
+      background:rgba(0,0,0,0.6); padding:0.5rem 1rem;
+      font-size:1.5rem;
+    }
+
+    .prev, .next {
+      position:absolute; top:50%; background:rgba(0,0,0,0.5);
+      border:none; color:#fff; padding:0.5rem;
+      cursor:pointer; transform:translateY(-50%);
+    }
+
+    .prev { left:10px; } .next { right:10px; }
+    
+    /* CARDS */
+    .cards { padding:2rem; backdrop-filter: blur(5px); }
+    .card-container {
+      display:flex; gap:1rem; flex-wrap:wrap; justify-content:center;
+    }
+    .card {
+      background:rgba(255,255,255,0.1);
+      padding:1rem; border-radius:8px;
+      width:300px; text-align:center;
+      overflow:hidden; transition: transform 0.3s;
+    }
+    .card img { width:100%; border-radius:4px; transition: transform 0.3s; }
+    @media (min-width:100%) {
+      .card:hover { transform:scale(1.05); }
+      .card:hover img { transform:scale(1.1); }
+    }
+    
+    /* ABOUT */
+    .about { padding:2rem; backdrop-filter: blur(5px); text-align:center; }
+    
+    /* FOOTER */
+    footer .footer-container {
+      background:#222;
+      padding:1.5rem 2rem;
+      display:flex; flex-wrap:wrap;
+      justify-content:space-between;
+      text-align:center;
+    }
+    .footer-container > div { margin:0.5rem; }
+    .footer-container a { color:#1e90ff; text-decoration:none; }
+    
+    /* SCROLLBAR*/
+    body::-webkit-scrollbar {
+      width:8px;
+    }
+    body::-webkit-scrollbar-track {
+      background:rgba(255,255,255,0.1);
+    }
+    body::-webkit-scrollbar-thumb {
+      background:rgba(30,144,255,0.6);
+      border-radius:4px;
+    }
+
+    .each{
+        background-color: rgba(0, 128, 0, 0.281);     
+    }
+
+    .filer{
+        padding:2rem; backdrop-filter: blur(5px); text-align:center;
+        align-items: center;
+        position: relative;
+    }
+
+    .contact{
+        align-items: center;
+        position: relative;
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><img src="Add a heading_20241007_192114_0000.png" style="width: 40%; height: 60px; border-radius: 70%; box-shadow: 3px 3px 6px 3px lawngreen;" alt="Logo"><br> <br>FI Land & Survey</div>
+      <div class="menu-toggle">&#9776;</div>
+      <ul class="nav-links">
+        <li><a href="#home"><ins>Home </ins></a></li>
+        <li><a href="#about"><ins>About </ins></a></li>
+        <li><a href="#service"><ins>Service </ins></a></li>
+        <li><a href="#flier"><ins>E-Flier</ins></a></li>
+        <li><a href="#contact"><ins>Contact Us</ins></ins> </a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="slideshow">
+      <div class="slides">
+        <div class="slide active" style="background-image:url('68258715ae066.jpeg')">
+          
+        </div>
+        <div class="slide one" style="background-image:url('104384930-forest-jungle-of-the-cat-ba-island-halong-bay-in-vietnam.webp')">
+          
+        </div>
+        <div class="slide" style="background-image:url('undp-ng-mbaatase-2022-2.jpg')">
+         
+        </div>
+        <div class="slide" style="background-image:url('topographic-survey-services.jpg')">
+         
+        </div>
+        <div class="slide" style="background-image:url('park-path.jpg')">
+         
+        </div>
+      </div>
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
+    </div>
+  </section>
+
+  <section id="service" class="cards">
+    <h1 style="text-align: center; background: linear-gradient(rgba(8, 104, 8, 0.322), rgba(19, 114, 19, 0.336)); text-shadow: 1px 2px 2px black; font-size: 250%;"><b"><i>Welcome To</i> FI Land & Survey</b>, Your Trusted Partner in Real Estate.</h1><br><br>
+    <h2 style="text-align: center; align-items: center;">Our Services</h2><br>
+    <div class="card-container">
+      <div class="card">
+        <img src="Surveyor.jpeg" alt="House 1"><br><br>
+        <h3>Land Surveying</h3>
+        <p>
+            At FI Land and Survey, we specialize in offering premium lands and properties across Nigeria.
+             Our commitment to professionalism, transparency, 
+            and client satisfaction has earned us the trust of numerous clients both locally and internationally.</p>
+      </div>
+      <div class="card">
+        <img src="MAN4.png" alt="House 2"><br><br><br>
+        <h3>We Sell Land</h3>
+        <p>Affordable Options Across Lagos
+            Ikorodu & Amukoko: Plots starting from just ₦600,000 – ₦1 million 
+            Epe: Slightly larger parcels from ₦2 million to ₦5 million – perfect for families or small businesses
+            Ibeju‑Lekki corridor: Entry-level plots from ₦1 million to ₦7 million, close to future infrastructure hubs.</p>
+      </div>
+      <div class="card">
+        <img src="MAN2.png" alt="House 3"><br><br><br><br><br>
+        <h3>Real Estate Agent</h3>
+        <p>At FI Land & Survey, we understand that opportunities in real estate don't wait—and neither should you. 
+            That’s why we pride ourselves on being consistently available and responsive, 
+            ensuring you never miss a chance to secure your ideal property.</p>
+      </div>
+      <div class="card">
+        <img src="CO.jpg" alt="House 3"><br><br><br>
+        <h3>C of O Processing</h3>
+        <p>We are pleased to inform you that all necessary documents required for the processing of the Certificate of Occupancy
+             (C of O) have been successfully compiled and submitted. This includes all supporting ownership 
+             documents, identification, land survey plans,
+             and any other relevant paperwork as stipulated by the approving authority.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="each">
+    <h1 style="background-color: rgba(0, 128, 0, 0.37); font-size: 259%; text-shadow: 2px 3px 2px black;">Why Choose Us?</h1><br><br>
+    <img src="Add a heading_20241007_192114_0000.png" style="width: 120px; height: 120px; border-radius: 100%; box-shadow: 2px 0.3px 3px rgb(4, 121, 14);"><h4>Proven Track Record:</b></h4>
+    <img src="" alt="">
+    Our clients consistently commend our professionalism and integrity.
+          For instance, a client from Lekki, Lagos, noted, <i><b>"The professional touch is second to none... 
+          the entire arrangement was professionally amazing."Located in the heart of the city!<br><br>
+
+          <p><h3>Transparent Processes: </h3>We ensure all transactions are clear and straightforward,
+             providing clients with peace of mind. As highlighted by a client from Victoria Island, Lagos, 
+            <o style="background-color: rgba(89, 224, 89, 0.219);">"I felt very comfortable about recommending you to my friends because my first interaction with
+             you convinced me that you were not just a professional, you were a competent one, and also a man of 
+             integrity."</o> </p><br><br>
+
+             <h4><b>Client-Centric Approach:</b></h4> <br>
+             Our clients appreciate our dedication. A client from Ajah, Lagos, shared,
+             <i> "I have met with several real estate companies in Nigeria, 
+                but FI Land & Survey stands out of them all...
+                 They are organised, honest and highly professional."</i><br><br>
+
+                <h4 style="font-size: 129%;">Serving Clients Globally:</h4><br>
+                    We cater to clients both within Nigeria and abroad. Our international clients have expressed satisfaction
+                     with our services, noting our honesty and professionalism. <br><br>
+
+
+                    <h2>Our Commitment Licensed and Registered: </h2><br>
+                        We are fully registered with the Real 
+                        Estate Developers Association of Nigeria (REDAN), ensuring compliance with industry standards. 
+                        Continuous Support: Our relationship with clients doesn't end after a transaction. 
+                        We offer ongoing support to ensure satisfaction and address any concerns.</h2><br><br>
+                        <section id="flier" class="flier">
+                            <img src="R2.jpg" style="width: 360px; height: 400px; align-items: center;"></section>
+                    </div>
+  </section>
+  <section id="contact" style="text-align: center;"> Contact Us Now</section><hr>
+  <footer>
+    <div class="footer-container">
+      <div class="contact">📞 +234 906 570 9708</div>
+      <div class="location"><b>Location: </b> Lagos Nigeria</div>
+      <div class="social"> <b>Our Socials:</b>
+        <a href="https://www.instagram.com/brorico7comedy?igsh=YzljYT1ODg3Zg==">Instagram</a> | <a href="www.youtube.com/@Bro-rico7">YouTube</a> | <a href="#">Facebook</a>
+      </div>
+      <div class="copy">&copy; 2025 FI Land & Survey. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+    
+    const slides = document.querySelectorAll('.slide');
+    let current = 0;
+    function showSlide(i) {
+      slides.forEach((s, idx) => s.classList.toggle('active', idx === i));
+    }
+    document.querySelector('.next').addEventListener('click', () => {
+      current = (current + 1) % slides.length;
+      showSlide(current);
+    });
+    document.querySelector('.prev').addEventListener('click', () => {
+      current = (current - 1 + slides.length) % slides.length;
+      showSlide(current);
+    });
+    setInterval(() => {
+      current = (current + 1) % slides.length;
+      showSlide(current);
+    }, 5000);
+    </script>
+</body>
+</html>
